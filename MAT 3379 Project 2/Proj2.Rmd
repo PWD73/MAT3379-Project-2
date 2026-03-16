@@ -1,0 +1,51 @@
+---
+title: "Project part 2"
+author: "Philippe Deslauriers"
+date: "2026-03-16"
+output: pdf_document
+---
+
+```{r setup, include=FALSE}
+library(dtplyr)
+library(ggplot2)
+library(forecast)
+library(rmarkdown)
+```
+
+
+## Intro
+
+
+
+## Data 
+```{r}
+Wind= read.csv("wind-power-production-us.csv", header = TRUE)
+Temp= read.csv("average-monthly-surface-temperature.csv", header = TRUE)
+WindTS= ts(data = Wind$wind_united_states, end = 265, frequency = 12 ) #Converting the wind data to a time series
+TempTS= ts(data = Temp$Average.surface.temperature, start = 6, frequency = 12) # Convert the temperature data into a time series object
+```
+
+
+## Dickey–Fuller
+
+
+
+
+
+## ARMA Model Selection
+
+
+
+## ARMA Estimation 
+
+
+
+## Diagnostic tests
+
+
+
+## Bivariate and Cross-correlations
+
+
+
+## Forcasting
